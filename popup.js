@@ -71,8 +71,11 @@ document.addEventListener('DOMContentLoaded', async () => {
       div.className = 'session-item';
       div.innerHTML = `
         <div class="session-info">
-          <img src="${favicon}" class="session-icon">
-          <span class="session-name">${domain}</span>
+          <img src="${favicon}" class="session-icon" onerror="this.src='icons/icon16.png'">
+          <div class="session-name-container">
+            <span class="session-name">${domain}</span>
+            <span class="session-status">${isWhitelisted ? 'Whitelist Enabled' : 'Auto-Pause Active'}</span>
+          </div>
         </div>
         <label class="switch">
           <input type="checkbox" class="session-toggle" data-domain="${domain}" ${isWhitelisted ? '' : 'checked'}>

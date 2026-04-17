@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AutoPause Pro</title>
+  <title>SensePlay</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -13,8 +13,8 @@
   <div class="container">
     <header>
       <div class="logo-area">
-        <img src="logo.png" class="logo-image" alt="AutoPause">
-        <h1>AutoPause Pro</h1>
+        <img src="icons/icon128.png" class="logo-image" alt="SensePlay">
+        <h1>SensePlay</h1>
       </div>
       <label class="switch">
         <input type="checkbox" id="master-switch" checked>
@@ -30,28 +30,40 @@
     <div class="section">
       <h2>General Control</h2>
       <div class="setting-item">
-        <span class="setting-title">Tab Switch Control</span>
+        <div class="setting-info">
+          <span class="setting-title">Tab Switch Control</span>
+          <span class="setting-description">Pause media when switching to another tab</span>
+        </div>
         <label class="switch">
           <input type="checkbox" id="tab-switch" checked>
           <span class="slider"></span>
         </label>
       </div>
       <div class="setting-item">
-        <span class="setting-title">Background Focus</span>
+        <div class="setting-info">
+          <span class="setting-title">Background Focus</span>
+          <span class="setting-description">Pause when browser window is minimized</span>
+        </div>
         <label class="switch">
           <input type="checkbox" id="minimize-switch" checked>
           <span class="slider"></span>
         </label>
       </div>
       <div class="setting-item">
-        <span class="setting-title">Video Content</span>
+        <div class="setting-info">
+          <span class="setting-title">Video Content</span>
+          <span class="setting-description">Auto-pause for players like YouTube</span>
+        </div>
         <label class="switch">
           <input type="checkbox" id="video-switch" checked>
           <span class="slider"></span>
         </label>
       </div>
       <div class="setting-item">
-        <span class="setting-title">Music & Audio</span>
+        <div class="setting-info">
+          <span class="setting-title">Music & Audio</span>
+          <span class="setting-description">Auto-pause for Spotify, SoundCloud, etc.</span>
+        </div>
         <label class="switch">
           <input type="checkbox" id="audio-switch" checked>
           <span class="slider"></span>
@@ -66,6 +78,20 @@
         <!-- Dynanmic sessions -->
       </div>
     </div>
+
+    <footer>
+      <div class="support-area">
+        <a href="https://buymeacoffee.com/anisarzoo" target="_blank" class="coffee-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+          Buy me a coffee
+        </a>
+        <div class="qr-container">
+          <span class="qr-label">Scan to Support</span>
+          <img src="assets/qr-code.png" alt="QR Support" class="qr-img">
+        </div>
+      </div>
+      <p class="motto">Focus on what matters.</p>
+    </footer>
   </div>
   <script src="popup.js"></script>
 </body>

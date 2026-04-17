@@ -1,13 +1,18 @@
 {
   "manifest_version": 3,
-  "name": "AutoPause Pro",
+  "name": "SensePlay",
   "version": "1.0",
-  "description": "Premium media control with auto-pause.",
+  "description": "Intelligent media control that senses your focus.",
   "permissions": ["storage", "tabs", "scripting", "notifications"],
   "host_permissions": ["<all_urls>"],
   "action": {
     "default_popup": "popup.html",
-    "default_icon": "logo.png"
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
   },
   "background": {
     "service_worker": "background.js"
@@ -20,8 +25,9 @@
     }
   ],
   "icons": {
-    "16": "logo.png",
-    "48": "logo.png",
-    "128": "logo.png"
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
   }
 }
